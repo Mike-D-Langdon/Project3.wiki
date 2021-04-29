@@ -1,1 +1,6 @@
-Welcome to the Project3 wiki!
+# App Name: Shoutout
+# Group 1 members:
+* Corneilious Eanes
+* Michael Langdon
+* Jenny Vo
+* Margaret Hu
