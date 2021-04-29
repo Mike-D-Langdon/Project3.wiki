@@ -10,8 +10,8 @@
 ![Repo](https://imgur.com/9rE1UpT.png)
 
 ### Android Studio
-[Android](https://i.imgur.com/97QaiEi.png)
+![Android](https://i.imgur.com/97QaiEi.png)
 
 ### Git
-[Git](https://i.imgur.com/eZdbHUs.png)
+![Git](https://i.imgur.com/eZdbHUs.png)
  
