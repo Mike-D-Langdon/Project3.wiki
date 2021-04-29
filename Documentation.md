@@ -7,7 +7,7 @@
 ![Discord](https://i.imgur.com/TieTOP2.png)
 
 ### Github Repos
-![Repo](https://imgur.com/9rE1UpT.png)
+![Repo](https://i.imgur.com/UPZyU7O.png)
 
 ### Android Studio
 ![Android](https://i.imgur.com/97QaiEi.png)
