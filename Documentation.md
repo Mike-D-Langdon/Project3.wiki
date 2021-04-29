@@ -1,5 +1,7 @@
 ### Code Documentation:
 
+Link: http://csweb01.csueastbay.edu/~zh8985/project3/docs/
+
 ### Scrum Project Docs:
 ![Zenhub](https://i.imgur.com/0HNy75G.png)
 
