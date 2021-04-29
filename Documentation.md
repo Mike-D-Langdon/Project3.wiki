@@ -1,7 +1,17 @@
 ### Code Documentation:
 
 ### Scrum Project Docs:
-![](https://i.imgur.com/0HNy75G.png)
+![Zenhub](https://i.imgur.com/0HNy75G.png)
 
-### Communications:
-![](https://i.imgur.com/TieTOP2.png)
+### Unit Testing:
+
+## Communications:
+![Discord](https://i.imgur.com/TieTOP2.png)
+
+### Github Repos
+
+### Android Studio
+
+### Git
+
+### 
