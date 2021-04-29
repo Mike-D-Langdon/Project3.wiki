@@ -6,4 +6,4 @@
 ### Testing
 
 ### Communications:
-![](https://imgur.com/TieTOP2)
+![](https://i.imgur.com/TieTOP2.png)
